@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+# Generated inspection logs
+output/
+# Raw sensor dumps
+data/raw_sensor_stream.bin
+*.log
+.DS_Store
+.idea/
+.vscode/

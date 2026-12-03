@@ -1,0 +1,16 @@
+[project]
+name = "aerostruct-vision"
+version = "0.2.0"
+description = "Structural crack segmentation, thermal hotspot scoring, and bounded serial/simulated UAV telemetry."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sanchitha V" }]
+
+[project.urls]
+Repository = "https://github.com/Sanchitha-V/aerostruct-vision"
+Issues = "https://github.com/Sanchitha-V/aerostruct-vision/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
